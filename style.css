@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 14px; font-family: Arial, sans-serif; background: #f0f4f8; color: #263445; }
+.card { max-width: 540px; margin: 30px auto; padding: 30px; background: white; border-radius: 12px; box-shadow: 0 5px 18px #172b4d18; }
+h1 { margin: 0 0 8px; text-align: center; color: #234e70; }
+.subtitle { margin: 0 0 25px; text-align: center; color: #64748b; line-height: 1.5; }
+form label { display: block; margin: 16px 0 7px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; background: white; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #bfdbfe; border-color: #3b82f6; }
+button, .button { display: block; width: 100%; margin-top: 22px; padding: 12px; border: 0; border-radius: 6px; background: #256b91; color: white; text-align: center; text-decoration: none; font-size: 16px; cursor: pointer; }
+button:hover, .button:hover { background: #174b6a; }
+h2 { color: #234e70; margin-top: 26px; }
+table { width: 100%; margin-top: 16px; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #dbe3eb; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { width: 36%; background: #f1f5f9; }
+.check { width: 52px; height: 52px; margin: 0 auto 15px; border-radius: 50%; display: grid; place-items: center; background: #dcfce7; color: #15803d; font-size: 32px; }
+@media (max-width: 480px) { .card { margin: 10px auto; padding: 20px; } }
